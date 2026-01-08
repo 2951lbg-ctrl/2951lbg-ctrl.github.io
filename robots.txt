@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://2951lbg-ctrl.github.io/sitemap.xml
